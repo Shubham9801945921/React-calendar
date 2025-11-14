@@ -18,7 +18,7 @@ Minimal and clean UI
 
 # Clone the repository
 
-git clone https://github.com/your-username/react-calendar.git
+git clone https://github.com/Shubham9801945921/React-calendar.git
 
 # Install dependencies
 
@@ -45,4 +45,4 @@ Shows weekday names (Su–Sa).
 ✔ CalendarGrid
 
 Renders all date cells using the generated month matrix.
-"# React-calendar" 
+"# React-calendar"
